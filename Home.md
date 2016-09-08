@@ -1,7 +1,7 @@
 ### Welcome
 Welcome to the gingers390x wiki!
 
-Ginger S390x is an open source host management plugin to [WoK](https://github.com/kimchi-project/wok/), that provides an intuitive web panel with common tools for configuring and operating Linux systems.
+Ginger S390x is an open source host management plugin to [WoK](https://github.com/kimchi-project/wok/), that provides an intuitive web panel with common tools for configuring and operating Linux systems especially I/O device handling on s390x architecture.
 
 ### Keep in touch!
 There are lots of ways to work with the team. Find all our channels on the [communications](https://github.com/kimchi-project/ginger/wiki/Communications) page.
