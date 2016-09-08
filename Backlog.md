@@ -7,7 +7,6 @@ Here are listed all the items we are thinking about to have in Ginger S390X.
 *      manage Tape devices
 * Performance Measurement and Diagnosis
 * HPM-based Workload Management: UI front-end for policy mgmt
-* crypto card configuration support
-* SMT
+* SMT(Simultaneous Multi Threading)
 
 Feel free to contribute!
