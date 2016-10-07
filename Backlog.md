@@ -1,12 +1,16 @@
-Here are listed all the items we are thinking about to have in Ginger S390X.
-* Setup Security and Crypto support
-*     Firewalls, SELinux, PAM config 
+Here are listed all the items we are thinking about to have in Ginger S390X in the up coming releases.
 * Configure Network
-*       Hyper Sockets
+*       Hiper Sockets
 * Configure Storage
 *      manage Tape devices
-* Performance Measurement and Diagnosis
 * HPM-based Workload Management: UI front-end for policy mgmt
-* SMT(Simultaneous Multi Threading)
+* Crypto Express Card configuration
+*     Crypto Adapter support, Random number generation etc...
+* Setup Security 
+*     Firewalls, SELinux, PAM config 
+* Performance Measurement and Diagnosis
+
+
+
 
 Feel free to contribute!
